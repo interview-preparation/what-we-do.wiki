@@ -1,4 +1,4 @@
 # Road Map
 <p align="center">
-[[images/roadmap.jpg]]
+[[images/roadmap.png]]
 </p>
